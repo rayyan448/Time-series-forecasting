@@ -1,0 +1,5 @@
+model,MAE,RMSE,MAPE,variable
+iTransformer,3.7444,4.3165,24.76,
+SARIMA,4.1254,4.9609,25.7,
+iTransformer,21.7737,24.8206,33.36,Humidity
+SARIMA,15.2516,18.0722,24.79,Humidity

@@ -1,0 +1,9 @@
+model            mae      rmse      mape     variable
+                                              temperature
+itransformer    3.7444    4.3165    24.76
+
+timesfm         2.3795    2.883     13.52     temperature
+
+itransformer    21.7737   24.8206   33.36     humidity
+
+timesfm        9.8429     13.2807   17.11     humidity

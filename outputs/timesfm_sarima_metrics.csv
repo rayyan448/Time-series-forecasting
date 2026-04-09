@@ -1,0 +1,7 @@
+Model,Variable,MAE,RMSE,MAPE,Rating
+TimesFM,CO,0.8034,1.1247,55.0,Needs improvement
+SARIMA,CO,1.3795,1.6624,108.33,Needs improvement
+TimesFM,Humidity,9.8429,13.2807,17.11,Acceptable
+SARIMA,Humidity,15.3177,18.1362,24.91,Needs improvement
+TimesFM,Temperature,2.3795,2.883,13.52,Acceptable
+SARIMA,Temperature,4.1083,4.9433,25.6,Needs improvement
